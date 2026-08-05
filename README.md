@@ -3,7 +3,7 @@
 
 Senior blockchain security auditor with over a decade of experience analyzing complex systems. Active Ethereum contributor since 2016, with 4+ years of professional experience assessing protocol and smart contract security across multiple blockchain ecosystems.
 
-Currently a Senior Security Auditor at Defense [by Thesis], previously at Least Authority, contributing to security assessments of 40+ projects spanning smart contracts, cross-chain infrastructure, and protocol-level architectures.
+Currently co-founder and Senior Security Engineer at Verified by Humans, previously at Defense [by Thesis] and Least Authority, contributing to security assessments of 40+ projects spanning smart contracts, cross-chain infrastructure, and protocol-level architectures.
 
 Focused on identifying systemic and protocol-level vulnerabilities through rigorous reasoning about trust boundaries, state transitions, economic assumptions, and adversarial edge cases. Combines detailed code analysis with architecture review and direct collaboration with protocol teams to uncover subtle, high-impact risks.
 
@@ -78,6 +78,15 @@ Particularly interested in the security, correctness, and privacy properties of 
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="https://docs.fivenorth.io/"><strong>FiveNorth</a></strong></td>
+      <td><strong>Loop Wallet</strong></td>
+      <td><strong>July 2026</strong></td>
+      <td><strong><a href="PDFs/VBH/260729_VBH__FiveNorth_Loop_Wallet_Public_Summary_Audit_Report.pdf">📄</a></strong></td>
+      <td><strong>Wallets</strong></td>
+      <td><strong>Go, JavaScript</strong></td>
+      <td><strong>3.3-3.6, 3.7-3.10, 4.2-4.6, 5.2-5.9, 6.2-6.7, 8.2-8.6</strong></td>
+    </tr>
     <tr>
       <td><a href="https://www.mezo.org/"><strong>Mezo</a></strong></td>
       <td><strong>Mezo Earn Smart Contracts</strong></td>
@@ -322,6 +331,7 @@ Particularly interested in the security, correctness, and privacy properties of 
 | **Rust**     | 
 | **Typescript** |  
 | **Javascript** | 
+| **Go**     |  
 | **Java**     |  
 
 
