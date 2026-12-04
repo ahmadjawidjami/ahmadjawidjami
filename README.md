@@ -320,8 +320,3 @@ Finding IDs follow the linked report. Least Authority reports use letters for is
 - **Security domains** — DeFi lending, staking and rewards, DAO governance, cross-chain bridges, and wallets.
 - **Methods and tools** — Manual code review, protocol architecture review, threat modeling, invariant analysis, Foundry fuzz and invariant testing, and AI-assisted audit workflows.
 - **Languages** — Solidity, Rust, Vyper, DAML, TypeScript, JavaScript, Go, Java.
-
-
-## Keywords
-
-#audit #auditor
